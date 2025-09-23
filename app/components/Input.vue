@@ -11,14 +11,14 @@ const model = defineModel<string>()
 
 <template>
   <div>
-    <label :for="id" class="block text-sm font-medium text-black">{{ label }}</label>
+    <label :for="id" class="block text-sm font-semibold text-white mb-3">{{ label }}</label>
 
     <input
       :id
       v-model="model"
       :type
       :placeholder
-      class="mt-1 inline-flex w-full items-center rounded-lg border bg-black/10 p-3 text-xs leading-none text-black shadow-sm outline-none focus:shadow-[0_0_0_2px] focus:shadow-black"
+      class="mt-1 inline-flex w-full max-w-80 items-center rounded-lg border bg-gray-950/0 p-3 text-xs leading-none text-white shadow-sm outline-none focus:shadow-[0_0_0_2px] focus:shadow-black"
     >
   </div>
 </template>
