@@ -48,12 +48,11 @@ const accordions = [
         Explore meus projetos e habilidades desenvolvidos com paixão, foco no design minimalista
         e experiências funcionais.
       </p>
-      <a
-        href="#projetos"
-        class="mt-12 px-10 py-3 rounded-full text-white font-extralight border border-gray-700 bg-gray-900/40 hover:bg-blue-500 hover:border-blue-500 hover:text-white transition-all duration-300 shadow-lg"
+      <button
+        class="mt-12 px-10 py-3 rounded-full text-white font-semibold bg-blue-500 hover:bg-blue-500 hover:border-blue-500 hover:font-bold transition-all duration-300 shadow-lg"
       >
         Ver Projetos
-      </a>
+      </button>
     </section>
 
     <section id="sobre-mim" class="px-6 md:px-60 mb-10">
